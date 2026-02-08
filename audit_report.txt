@@ -1,0 +1,10 @@
+=== LINUX PRIVILEGE ESCALATION AUDIT REPORT ===
+Scan Date: 2026-02-08 16:14:25.801617
+
+[+] Current User: [92mgaurav[0m (UID: 1000)
+[*] Privilege Level: Limited User (Escalation Required)
+[+] Kernel Version: [92m6.17.10+kali-amd64[0m
+[*] OS Release: Linux-6.17.10+kali-amd64-x86_64-with-glibc2.42
+[*] Hostname: kali
+[*] Architecture: x86_64
+[*] Scanning filesystem for SUID binaries... (This may take a moment)
